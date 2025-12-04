@@ -1,0 +1,284 @@
+.navbar
+{
+    /* border: 3px solid red; */
+    display: flex;
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    background-color: grey;
+    color: white;
+    padding-left: 5px;
+    position: sticky;
+    top: 0%;
+
+}
+
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+.section1
+{
+    /* border: 2px solid red; */
+    height: 600px;
+    background-image: url("https://www.w3schools.com/w3images/parallax1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-y: -80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0.7;
+    
+}
+
+.logo
+{
+    
+    color: white;
+    background-color: black;
+    font-size: 35px;
+    padding: 10px;
+    letter-spacing: 10px;  
+}
+
+
+.section2
+{
+    /* border: 2px solid red; */
+    height: 300px;
+    text-align: center;
+    padding: 30px;
+    color: rgb(155, 149, 149);
+    
+     
+}
+
+.one
+{
+
+    width: 900px;
+    /* border: 2px solid red; */
+    display: flex;
+    text-align: center;
+    text-align: left;
+    padding: 10px;
+    margin-left: 300px;
+    
+}
+
+.section3
+{
+    /* border: 3px solid black; */
+    height: 699px;
+    display: flex;
+    justify-content: center;
+}
+
+.box1
+{
+    height: 600px;
+    width: 800px;
+    /* border: 2px solid red; */
+    margin: 20px;
+    padding-top: 160px;
+}
+
+.box2
+{
+    height: 500px;
+    width: 600px;
+    /* border: 2px solid red;   */
+    margin: 20px;
+    text-align: left; 
+    padding-top: 80px;
+}
+
+.section4
+{
+    /* border: 3px solid black; */
+    height: 400px;
+
+}
+
+.img1
+{
+    opacity: 0.7;
+}
+
+.img1:hover
+{
+    opacity: 1;
+}
+
+.photography1
+{
+    height: 40px;
+    width: 300px;
+    /* border: 3px solid black; */
+}
+
+/* .ok
+{
+    content: 90%;
+    color: blue;
+} */
+
+
+.section5
+{
+    background-image: url("https://www.w3schools.com/w3images/parallax2.jpg");
+    /* border: 3px solid black; */
+    height: 500px;
+    background-position-y:-80px;
+    background-position-x:80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section6
+{
+    /* border: 3px solid red; */
+    height: 160px;
+    display: flex;
+    padding-top:30px;
+    gap: 30px;
+    font-size: 20px;
+    justify-content: space-around;
+    color:white;
+    background-color: black;
+    
+
+}
+
+.content
+{
+    font-size: 30px;
+    color: white;
+     display: flex;
+    /* align-items: center */
+    gap: 30px;
+    border: 3px solid black;
+    margin-left: 90px;
+}
+
+
+
+.logo1
+{
+     color: white;
+    letter-spacing: 10px;  
+    font-size: 50px;
+     letter-spacing: 10px;  
+     margin-bottom: 20px; 
+}
+
+.section7
+{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 30px;
+    padding: 10px;
+    /* border: 2px solid black; */
+}
+
+.img_section
+{   
+    height: 180px;
+    width: 200px;
+    padding: 10px;
+    opacity: 0.5;
+}
+
+.section8
+{
+    /* border: 3px solid black; */
+    height: 400px; 
+    margin-top: 30px;
+ 
+}
+
+.section_8 
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center; 
+    margin-top: 10px;
+}
+
+.img_section:hover
+{
+    opacity: 1;
+}
+
+.button1
+{
+     font-size:18px;
+    height: 50px;
+    width: 120px;
+    background-color: black;
+    color: yellow;
+    
+}
+
+.button2
+{
+    display: flex;
+    flex: row;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.section9 
+{
+    /* border: 3px solid black; */
+    background-image: url("https://www.w3schools.com/w3images/parallax3.jpg");
+    margin-top: 20px;
+    height: 400px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-y:-250px;
+    display: flex;
+    flex:row;
+    justify-content:center;
+    align-items: center;
+    color: white;
+}
+
+.section10
+{
+    
+    color: black;
+    text-align: center;
+    margin-top:20px;
+    padding: 20px;
+}
+
+
+.section11
+{
+  /* border: 3px solid black; */
+  height: 800px;
+  display: flex;
+  flex:row;
+  justify-content: center;
+}
+
+.sec1
+{
+  /* border:2px solid red; */
+  height: 800px ;
+  width: 400px;
+  margin: 30px;
+}
+
+.ok1
+{
+    text-align: left;
+}
+
